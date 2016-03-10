@@ -35,14 +35,14 @@ Below is the sample test case sheet with data columns corresponding to elements 
 
 For above Request XML and test case data sheet we would need an XML that is tagged using RIT Tags as below - 
 
-'<books>
+`<books>
   <book>
     <title>%%title%%</title>
     <author>%%author%%</author>
     <year>%%year%%</year>
     <price>%%price%%</price>
   </book>
-</books>'
+</books>`
 
 To auto-generate the above XML follow the below steps - 
 
