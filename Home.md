@@ -12,8 +12,8 @@ This is a small utility html file using JavaScript functions that automates addi
 
 Consider the below Request XML - 
 
-`<books>`
-  `<book>
+`<books>
+  <book>
     <title></title>
     <author></author>
     <year></year>
@@ -30,7 +30,8 @@ Below is the sample test case sheet with data columns corresponding to elements 
 <author></author>
 <year></year> above xml.
 
-![](/Users/harinivas/Downloads/TestWithData.tiff)
+
+![Spreadsheet with Data](https://raw.githubusercontent.com/harinivas-ganapathy/RITUtility/master/images/TestWithData.tiff)
 
 
 For above Request XML and test case data sheet we would need an XML that is tagged using RIT Tags as below - 
@@ -57,3 +58,5 @@ To auto-generate the above XML follow the below steps -
 1. Copy, paste in RIT Send Request steps.
 
 Refer below figure.
+
+![](https://raw.githubusercontent.com/harinivas-ganapathy/RITUtility/master/images/Example_1.tiff)
